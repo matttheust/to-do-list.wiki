@@ -1,0 +1,1 @@
+A Lista de Tarefas é um aplicativo simples desenvolvido para permitir que os usuários gerenciem suas tarefas diárias. Ele oferece recursos para adicionar novas tarefas, editar tarefas existentes, marcar tarefas como concluídas e em breve permitirá excluir tarefas da lista.
