@@ -1,9 +1,9 @@
 O aplicativo de Lista de Tarefas possui as seguintes funcionalidades:
 
-Adicionar novas tarefas.
+* Adicionar novas tarefas.
 
-Editar tarefas existentes.
+* Editar tarefas existentes.
 
-Marcar tarefas como concluídas.
+* Marcar tarefas como concluídas.
 
-(Em Desenvolvimento) Excluir tarefas da lista.
+* **(Em Desenvolvimento)** Excluir tarefas da lista.
